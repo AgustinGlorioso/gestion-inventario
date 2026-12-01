@@ -1,6 +1,6 @@
 # Sistema de Gestión de Inventario
 
-Evaluación técnica para Desarrollador Junior Full Stack. Backend en FastAPI y frontend en React, con datos de prueba.
+Backend en FastAPI y frontend en React, con datos de prueba.
 
 ## Requisitos
 
@@ -67,7 +67,3 @@ base_de_datos/
 └── MFD.jpg             # modelo físico de datos
 
 ```
-
-## Respuestas y decisiones
-
-Las respuestas a las preguntas conceptuales (partes 1 a 5) están en [Evaluación técnica Sistema de Gestión de Inventario.pdf](Evaluación%20técnica%20Sistema%20de%20Gestión%20de%20Inventario.pdf).
